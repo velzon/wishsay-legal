@@ -995,7 +995,7 @@ ol {
 <p class="section-lang"><a href="/wishsay-legal/en/#privacy" hreflang="en" lang="en" aria-label="Bu bölümün İngilizcesi">English</a></p>
     <article class="legal">
 <h2>Manifest Gizlilik Politikası ve Aydınlatma Metni</h2>
-<p><em>Son güncelleme: 17 Aralık 2026</em></p>
+<p><em>Son güncelleme: 18 Aralık 2026</em></p>
 <p>Bu metin, Manifest&#39;in hangi kişisel verileri hangi amaçla topladığını, bunları kimlerin görebildiğini ve hangi
 haklara sahip olduğunu açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (&quot;KVKK&quot;) ve AB Genel Veri Koruma
 Tüzüğü (&quot;GDPR&quot;) dikkate alınarak hazırlanmıştır ve KVKK&#39;nın 10. maddesi kapsamındaki aydınlatma metni yerine
@@ -1062,13 +1062,18 @@ E-posta: <strong><a href="mailto:info@velzon.tr">info@velzon.tr</a></strong></p>
 <td>İşareti ve kutlama sayısını göstermek, gönderiyi beğenenlere ve etiketlenenlere gerçekleştiğini bildirmek kaydettiğin gönderileri senin için saklamak ve bir gönderinin kaç hesap tarafından kaydedildiğini (yalnızca sayı olarak) göstermek</td>
 </tr>
 <tr>
+<td><strong>Zaman kapsüllerin</strong></td>
+<td>Bir dileği &quot;Zaman kapsülü&quot; olarak mühürlediysen: mühür bayrağı ve seçtiğin açılış tarihi, açılış bildiriminin gönderildiği zaman ve uygulama içi bildirim satırı. Kapsül, &quot;Sadece ben&quot; görünürlüğünde bir dilektir ve metni diğer dilekler gibi saklanır. Açılış tarihine kadar uygulama metni sana da göstermez; bu bir <strong>görüntü kilididir, şifreleme değildir</strong>: Manifest&#39;in sistemleri metni teknik olarak okuyabilir, yetkili bir makamın hukuka uygun talebi üzerine metin, diğer dilekler gibi hukuki dışa aktarımda yer alabilir. Kapsül hiçbir zaman başka kullanıcılara ve moderatörlere gösterilmez</td>
+<td>Dileğini seçtiğin tarihe kadar uygulamada gizlemek, o tarihte açmak ve (anlık bildirimleri açtıysan) açıldığını haber vermek</td>
+</tr>
+<tr>
 <td><strong>Aramalar</strong></td>
 <td><strong>Saklanmaz.</strong> Aramaya yazdığın metin yalnızca o aramayı yanıtlamak için kullanılır; kaydedilmez, kayda geçmez ve hesabınla ilişkilendirilmez</td>
 <td>—</td>
 </tr>
 <tr>
 <td><strong>Bildirimler</strong></td>
-<td>Etiket isteği ve onayı, gönderine gelen yorumlar ve yorumuna gelen cevaplar, gönderin belirli beğeni sayılarına (5, 10, 25, 50) ulaştığında gelen bildirim (bildirim beğeneni göstermez) gibi uygulama içi bildirimler, okunup okunmadıkları. Anonim bir yorumla ilgili bildirim yalnızca takma adı içerir</td>
+<td>Etiket isteği ve onayı, gönderine gelen yorumlar ve yorumuna gelen cevaplar, gönderin belirli beğeni sayılarına (5, 10, 25, 50) ulaştığında gelen bildirim (bildirim beğeneni göstermez) gibi uygulama içi bildirimler, okunup okunmadıkları. Anonim bir yorumla ilgili bildirim yalnızca takma adı içerir. Zaman kapsülün açıldığında, bildirimlerin açıksa, sabit metinli bir bildirim (&quot;Kapsülün açıldı&quot;) gelir; dilek metnini içermez</td>
 <td>Seni ilgilendiren gelişmeleri haber vermek</td>
 </tr>
 <tr>
@@ -1158,7 +1163,7 @@ filtresinden geçer; filtre metni kimseye göstermez ve ayrıca saklamaz, kurall
 <p><strong>Anlık bildirimler (isteğe bağlı):</strong> Ayarlar &gt; Bildirimler&#39;i açarsan, sana anlık bildirim gönderebilmemiz için
 cihazının bildirim kimliği (push token) hesabınla birlikte saklanır. Bildirimler Google&#39;ın Firebase Cloud Messaging
 hizmeti (veri işleyen) ve iOS&#39;ta Apple&#39;ın bildirim hizmeti (APNs) üzerinden iletilir. Bildirim metni geneldir; gönderi
-veya yorum içeriği, anonim yazarın kimliği ya da yaptırım gerekçesi içermez. Bu kimlik bildirimleri kapattığında,
+veya yorum içeriği, anonim yazarın kimliği ya da yaptırım gerekçesi içermez. Zaman kapsülünün açıldığını haber veren bildirim de aynıdır: yalnızca sabit bir metin ve dileğin kimliğini taşır, dileğin metnini taşımaz. Bu kimlik bildirimleri kapattığında,
 çıkış yaptığında ve hesabın silindiğinde silinir.</p>
 <p><strong>Yapmadıklarımız:</strong> Manifest&#39;te reklam yoktur, üçüncü taraf analiz veya takip aracı kullanılmaz. Verilerini satmayız.</p>
 <h4>Hassas bilgiler için açık rıza</h4>
@@ -1204,7 +1209,7 @@ kayıtlı bir hesap için tutulur ve diğer işlem kayıtları gibi 730 gün sak
 <li><strong>Ayar değişiklikleri:</strong> dil, &quot;etiketlenmeye izin ver&quot; ve &quot;varsayılan olarak anonim paylaş&quot; ayarlarının eski ve
 yeni değerleri.</li>
 <li><strong>Gönderiler:</strong> paylaşılan metin, anonim olup olmadığı, anonim takma adı, dili ve etiketlenen kişiler; bir gönderi
-düzenlendiğinde metnin <strong>önceki ve sonraki</strong> hâli; silindiğinde silinmeden önceki metni.</li>
+düzenlendiğinde metnin <strong>önceki ve sonraki</strong> hâli; silindiğinde silinmeden önceki metni. Bir dileği zaman kapsülü olarak mühürlediğinde, mühürleme işlemi de (dilek metni olmadan) kaydedilir. Dileğin metni ise, her gönderide olduğu gibi, oluşturma kaydında tutulur (bkz. 6. ve 8. bölümler); kapsülün görüntü kilidi bu kaydı etkilemez.</li>
 <li><strong>Yorumlar:</strong> metin, gönderi, anonim olup olmadığı, takma adı, gönderinin yazarı olup olmadığın ve yorumun sunucu
 tarafından senin için anonim ya da isimli yapılıp yapılmadığı (bkz. 4. bölüm); bir yorum düzenlendiğinde metnin
 önceki ve sonraki hâli; senin silmen veya gönderi sahibinin kaldırması durumunda o andan önceki metni; bir
@@ -1279,6 +1284,11 @@ kullanılır.</p>
 <td>5/1: açık rıza (anahtarı sen açarsın, istediğin an kapatırsın)</td>
 <td>6(1)(a): rıza</td>
 </tr>
+<tr>
+<td>Zaman kapsülü özelliğini sunmak: dileğini seçtiğin tarihe kadar gizlemek, o tarihte açmak ve açıldığını bildirmek</td>
+<td>5/2-c: sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (özelliği sen seçersin); açılış bildirimi yalnızca anlık bildirimleri açtıysan, açık rızana dayanır (5/1)</td>
+<td>6(1)(b): sözleşmenin ifası; bildirim için 6(1)(a): rıza</td>
+</tr>
 </tbody></table></div>
 <p>Manifest, 5651 sayılı Kanun kapsamında <strong>yer sağlayıcı</strong> olarak hareket eder. Trafik bilgisi niteliğindeki erişim
 kayıtları 2 yıl saklanır ve yetkili makamların hukuka uygun taleplerine yanıt verilir.</p>
@@ -1324,7 +1334,7 @@ kayıtları 2 yıl saklanır ve yetkili makamların hukuka uygun taleplerine yan
 </tr>
 <tr>
 <td>Gönderilerin</td>
-<td>Yalnızca yayımlanmış olanlar ve gönderide seçtiğin görünürlüğe göre: &quot;Arkadaşlar&quot; olarak paylaştıklarını yalnızca arkadaşların, &quot;Sadece ben&quot; olarak paylaştıklarını yalnızca sen görürsün; gizli hesabın varsa isimli gönderilerini yalnızca arkadaşların görür (anonim gönderilerin gizli hesaptan ve arkadaşlıklardan etkilenmez, herkese açık kalır). Engellediğin ya da seni engelleyen kişiler <strong>isimli</strong> gönderilerini göremez (anonim gönderilerin bu engelden etkilenmez)</td>
+<td>Yalnızca yayımlanmış olanlar ve gönderide seçtiğin görünürlüğe göre: &quot;Arkadaşlar&quot; olarak paylaştıklarını yalnızca arkadaşların, &quot;Sadece ben&quot; olarak paylaştıklarını yalnızca sen görürsün; zaman kapsülü olarak mühürlediğin dilek de &quot;Sadece ben&quot; görünürlüğündedir, açılış tarihine kadar uygulama metni sana da göstermez; gizli hesabın varsa isimli gönderilerini yalnızca arkadaşların görür (anonim gönderilerin gizli hesaptan ve arkadaşlıklardan etkilenmez, herkese açık kalır). Engellediğin ya da seni engelleyen kişiler <strong>isimli</strong> gönderilerini göremez (anonim gönderilerin bu engelden etkilenmez)</td>
 <td>Evet, gizlenmiş olanlar dahil: moderatörler yeni yayımlanan &quot;Herkes&quot; gönderilerini (gizli hesabın olsa da) gözden geçirebilir; &quot;Arkadaşlar&quot; gönderilerini yalnızca şikâyet edilirse görür, &quot;Sadece ben&quot; gönderilerini hiç görmez</td>
 </tr>
 <tr>
@@ -1504,6 +1514,10 @@ listesi Google&#39;ın yayımladığı listedir.</p>
 <td>Ay ve gökyüzü bildirimi tercihin ve gönderim kayıtların</td>
 <td>Hesabının silinmesi tamamlanana kadar; anahtarı kapatman gönderilmiş kayıtları silmez ama yeni bildirim gönderilmesini durdurur. Hesap kalıcı silinirken tümü silinir</td>
 </tr>
+<tr>
+<td>Zaman kapsülü bayrağın, açılış tarihin ve açılış bildirimi kaydın</td>
+<td>Dileğinle aynı süre: dileği silersen metin 30 gün sonra boşaltılır; hesabının silinmesi tamamlanınca hepsi silinir. Mühürleme işlem kaydı (metinsiz) diğer işlem kayıtları gibi 730 gün saklanır</td>
+</tr>
 </tbody></table></div>
 <p>Saklama süresi dolan veriler silinir, yok edilir veya anonim hâle getirilir. İşlem ve onay kayıtları, silinen
 gönderi ve yorum metinleri ve eski oturum kayıtları, süresi dolunca her gün çalışan otomatik bir işle silinir. İşlem kayıtlarının süresi, hesabının hâlâ açık olup olmamasından
@@ -1563,7 +1577,7 @@ seçmen yeterli. Her şey eskisi gibi geri gelir.</p>
 aşağıya bak.) Silmeden önce yazılmış metinlerde geçen @kullanıcı adın gizli kalır; bunun için eski kullanıcı adın
 ayrıca saklanır. Kullanıcı adını sonradan başkası alırsa eski bahsetmeler ona ait gösterilmez.</li>
 <li>Şifren değiştirilir; hesaba artık giriş yapılamaz ve hesap geri yüklenemez.</li>
-<li>Gönderilerinin ve yorumlarının metni silinir. Yüklediğin tüm resimlerin dosyaları depodan silinir ve açıklama
+<li>Gönderilerinin ve yorumlarının metni (zaman kapsüllerin ve açılış tarihleri dahil) silinir. Yüklediğin tüm resimlerin dosyaları depodan silinir ve açıklama
 metinleri boşaltılır (resim özetleri ve depolama anahtarları 6. bölümdeki süre boyunca kalır).</li>
 <li>Beğenilerin, etiketlerin (etiketlendiklerin ve gönderilerindeki etiketler), bildirimlerin, engelleme kayıtların
 (senin engellediklerin ve seni engelleyenler) ve oturum kayıtların silinir.</li>
