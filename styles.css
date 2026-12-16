@@ -66,6 +66,7 @@
   --amber-bg: #fff4d6;
   --amber-line: #d33a22;
   --small-shadow: 3px 3px 0 #1f1b2e;
+  --moon-lit: #ffd45a;
   --radius: 18px;
   --wrap: 1120px;
 }
@@ -89,6 +90,7 @@
     --amber-bg: #33280f;
     --amber-line: #ff6b6b;
     --small-shadow: 0 4px 12px rgb(255 61 154 / 22%);
+    --moon-lit: #f1f2ff;
   }
 }
 
@@ -596,6 +598,230 @@ ol {
   color: var(--link);
 }
 
+/* ---------- W-203: Dolunay ve Yeni Ay Takvimi (/takvim/, /en/calendar/) ---------- */
+
+.calendar-page {
+  max-width: 860px;
+}
+
+.tz-note {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.toc.years {
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--border-strong);
+  color: var(--on-primary);
+  box-shadow: var(--small-shadow);
+}
+
+.btn-primary:hover {
+  color: var(--on-primary);
+  filter: brightness(0.96);
+}
+
+.cta p:first-child {
+  margin-bottom: 14px;
+}
+
+.cta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+
+.cta .cta-line {
+  margin: 0;
+}
+
+.callout-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.4em;
+}
+
+.year-section {
+  padding-block: clamp(26px, 3.5vw, 40px) 0;
+  border-top: 1px solid var(--border);
+  margin-top: clamp(26px, 3.5vw, 40px);
+  scroll-margin-top: 64px;
+}
+
+.year-section:first-of-type {
+  margin-top: 30px;
+}
+
+.cal-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.cal-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 360px;
+  table-layout: fixed;
+  font-size: 0.98rem;
+}
+
+/* Sabit düzen: her yılın tablosunda sütunlar aynı hizada durur. */
+.cal-table th:nth-child(1) {
+  width: 44%;
+}
+
+.cal-table th:nth-child(2) {
+  width: 22%;
+}
+
+.cal-table caption {
+  /* Başlık h2'de; altyazı yalnız ekran okuyucu içindir. */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.cal-table th,
+.cal-table td {
+  text-align: left;
+  vertical-align: middle;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cal-table thead th {
+  background: var(--tint);
+  font-size: 0.85rem;
+}
+
+.cal-table tbody th {
+  font-weight: 600;
+}
+
+.cal-table tbody tr:last-child th,
+.cal-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cal-table tr.is-eclipse th,
+.cal-table tr.is-eclipse td {
+  background: var(--amber-bg);
+}
+
+.cal-table .wd {
+  color: var(--muted);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.cal-table td time {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Olay işareti: yalnız süs (metin her zaman yazılı); renk tek başına anlam taşımaz. */
+.ev {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  font-weight: 600;
+}
+
+.ev::before {
+  content: "";
+  flex: none;
+  width: 0.85em;
+  height: 0.85em;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  box-sizing: border-box;
+}
+
+.ev-full::before {
+  background: var(--moon-lit);
+}
+
+.ev-new::before {
+  background: transparent;
+}
+
+.ev-solar::before {
+  background: radial-gradient(circle, var(--ink) 38%, transparent 42%);
+  border-color: var(--amber-line);
+}
+
+.ev-lunar::before {
+  background: linear-gradient(90deg, var(--moon-lit) 50%, var(--amber-line) 50%);
+}
+
+.types {
+  padding-top: clamp(30px, 4vw, 48px);
+  margin-top: clamp(30px, 4vw, 48px);
+  border-top: 1px solid var(--border);
+}
+
+.type-card {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: clamp(18px, 3vw, 26px);
+  margin-block: 18px;
+  box-shadow: var(--small-shadow);
+}
+
+.type-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.7em;
+}
+
+.type-card h4 {
+  font-family: "Nunito", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin: 1.1em 0 0.3em;
+}
+
+.type-card p {
+  margin: 0 0 0.6em;
+}
+
+.type-card .safety {
+  background: var(--amber-bg);
+  border-left: 5px solid var(--amber-line);
+  border-radius: 0 12px 12px 0;
+  padding: 12px 16px;
+  margin-top: 1em;
+}
+
+.data-note {
+  margin-top: 28px;
+}
+
+@media (max-width: 620px) {
+  .cal-table th,
+  .cal-table td {
+    padding: 9px 10px;
+  }
+
+  .cal-table .wd {
+    display: block;
+    font-size: 0.85rem;
+  }
+}
+
 /* ---------- footer ---------- */
 
 .site-footer {
@@ -699,7 +925,9 @@ ol {
   .site-footer,
   .toc,
   .section-lang,
-  .back {
+  .back,
+  .cta,
+  .cta-line {
     display: none;
   }
 
