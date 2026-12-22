@@ -995,7 +995,7 @@ ol {
 <p class="section-lang"><a href="/wishsay-legal/#privacy" hreflang="tr" lang="tr" aria-label="This section in Turkish">Türkçe</a></p>
     <article class="legal">
 <h2>WishSay Privacy Policy</h2>
-<p><em>Last updated: 23 December 2026</em></p>
+<p><em>Last updated: 24 December 2026</em></p>
 <p>This policy explains what personal data WishSay collects, why, who can see it and what rights you have. It is
 written to meet the Turkish Personal Data Protection Law No. 6698 (&quot;KVKK&quot;) and the EU General Data Protection
 Regulation (&quot;GDPR&quot;). Under KVKK, this text also serves as our information notice (aydınlatma metni) under
@@ -1110,6 +1110,11 @@ Adding images to a post is entirely optional (see &quot;Post images&quot; below)
 <td><strong>Weekly horoscope notification setting</strong></td>
 <td>Whether you turned &quot;Weekly horoscope&quot; on (default: on) and, for each notification sent, the week and your account ID; this record exists so the same week&#39;s notification is not sent to you twice. The notification goes out every Sunday to accounts that have birth details saved; its text is the same for everyone and does not contain your sign or birth details. You can turn it off at any time in Settings &gt; Notifications</td>
 <td>To send a weekly manifest reminder and not to send the same notification again</td>
+</tr>
+<tr>
+<td><strong>Announcement notification setting</strong></td>
+<td>Whether you turned &quot;Announcements&quot; on (default: on) and, for each announcement sent, its ID and your account ID; this record exists so the same announcement is not sent to you twice. Our team writes the announcements (for example the opening of the Moon Circle or an important change); the text is the same for everyone and contains no third-party advertising. You can turn it off at any time in Settings &gt; Notifications</td>
+<td>To tell you about special days and news in the app and not to send the same announcement again</td>
 </tr>
 <tr>
 <td><strong>Session data</strong></td>
@@ -1229,7 +1234,7 @@ with your email address, that attempt and the requested handle are recorded and 
 <li><strong>Password reset:</strong> that a reset code was requested, a successful reset (and the sessions it ended) and failed
 reset attempts with the reason; the code itself and the password are never recorded. These records are kept only
 for an existing account and, like other activity records, for 730 days (see section 6).</li>
-<li><strong>Settings changes:</strong> the old and new values of your language, &quot;allow tagging&quot;, &quot;post anonymously by default&quot;, &quot;Similar wish notifications&quot;, &quot;Messages&quot;, &quot;Sky notifications&quot; and &quot;Weekly horoscope&quot; settings.</li>
+<li><strong>Settings changes:</strong> the old and new values of your language, &quot;allow tagging&quot;, &quot;post anonymously by default&quot;, &quot;Similar wish notifications&quot;, &quot;Messages&quot;, &quot;Sky notifications&quot;, &quot;Weekly horoscope&quot; and &quot;Announcements&quot; settings.</li>
 <li><strong>Posts:</strong> the text posted, whether it is anonymous, its anonymous alias, language and the people tagged; when a
 post is edited, the text <strong>before and after</strong> the edit; when it is deleted, the text before deletion. When you seal a wish as a time capsule, the sealing action is also recorded (without the wish text). The wish text itself is kept in the creation record like for any post (see sections 6 and 8); the capsule&#39;s display lock does not affect that record. When you create a post, whether the &quot;Match with similar wishes&quot; option is on and whether a target date/reminder was set (not the dates themselves) is recorded too; switching that option on or off, or changing or removing the reminder, later is written as a separate record (the before and after state as &quot;on/off&quot; or &quot;set/not set&quot;, with the post&#39;s visibility and status; no text and no dates).</li>
 <li><strong>Comments:</strong> the text, the post, whether it is anonymous, its alias, whether you are the post&#39;s author, and
@@ -1335,6 +1340,11 @@ for 2 years. These logs are used only for security, troubleshooting and respondi
 <td>Collecting the date of birth at registration and providing the weekly horoscope and its notification (you give the birth details at registration; you can turn the weekly notification off in Settings)</td>
 <td>5/1: explicit consent (separate checkbox at registration)</td>
 <td>6(1)(a): consent</td>
+</tr>
+<tr>
+<td>Telling you about special days and news in the app with announcement notifications (you can turn &quot;Announcements&quot; off at any time in Settings &gt; Notifications)</td>
+<td>5/2-f: legitimate interest, provided your fundamental rights and freedoms are not harmed; the in-app notification entry relies on this. A push notification to your phone is sent only if you turned phone notifications on, based on your explicit consent (5/1)</td>
+<td>6(1)(f): legitimate interest; for the push 6(1)(a): consent</td>
 </tr>
 <tr>
 <td>Sending a verification code to your phone number, resetting your password and protecting your account</td>
@@ -1597,6 +1607,10 @@ sub-processor list is the one Google publishes. The message you send from the &q
 </tr>
 <tr>
 <td>Your weekly horoscope notification setting and send records</td>
+<td>Until your account deletion is completed; turning the switch off stops new notifications but does not delete records already made. All of it is deleted when the account is permanently deleted</td>
+</tr>
+<tr>
+<td>Your announcement notification setting and send records</td>
 <td>Until your account deletion is completed; turning the switch off stops new notifications but does not delete records already made. All of it is deleted when the account is permanently deleted</td>
 </tr>
 <tr>
